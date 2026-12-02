@@ -1,12 +1,5 @@
-# Outstanding files
+# Outstanding deposit requirements
 
-The following original research files are not yet deposited:
+The author has recovered an archive containing original code, computational outputs, docking records, structure files, dependency specifications and tests. Its integrity has been checked offline. The archive itself has not yet been uploaded to this repository.
 
-- Original project archives from both computational research workspaces, including version history where available.
-- Executable analysis scripts, original inputs, dependency lock files and tests.
-- Original computational results and execution logs supporting manuscript claims.
-- Original docking input/output files and runtime records.
-- Structural analysis and figure-generation scripts and corresponding source data.
-- Complete provenance and parameter registries.
-
-Before a reproducibility release, verify file provenance, reconcile outputs with the manuscript, screen for credentials and personal information, and confirm author approval and licensing. Do not substitute reconstructed or fabricated files for original outputs.
+Outstanding: upload the privacy-screened archive; verify the hosted file checksum and access; confirm licensing and author approvals; independently execute and validate the scientific workflows if required. See [archive integrity audit](documentation/ARCHIVE_INTEGRITY_AUDIT.md).
